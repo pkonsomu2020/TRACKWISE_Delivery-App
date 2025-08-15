@@ -1,0 +1,9 @@
+{
+  "type": "fleet",
+  "format": "pdf",
+  "sections": ["summary"],
+  "filters": {
+    "dateRange": "last7days"
+  }
+}
+
